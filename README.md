@@ -18,7 +18,7 @@
 | 网页原型 | Flask 网页接收两个数，经 TCP 转发给 ESP8266 | 已进行本地软件烟雾检查；未验证硬件链路 |
 | 历史草稿 | 初始化、固定动作序列、巡航方案和失败实验 | 保留历史状态，供参考 |
 
-模块实验的结果不能自动推导为综合系统可用；本次整理未进行 Arduino 编译或飞行测试。具体软件检查记录见 [RELEASE_CHECKS.md](docs/RELEASE_CHECKS.md)。
+模块实验的结果不能自动推导为综合系统可用；本次整理未进行 Arduino 编译或飞行测试。具体软件检查记录见 [RELEASE_CHECKS.md](github-release/docs/RELEASE_CHECKS.md)。
 
 ## 目录结构
 
@@ -48,8 +48,8 @@
 
 ## 从哪里开始
 
-1. 先读 [验证状态与已知问题](docs/VALIDATION.md)，再选择要复现的单个模块。
-2. 按 [环境与接线说明](docs/SETUP.md) 安装依赖，核对开发板和实际引脚。
+1. 先读 [验证状态与已知问题](github-release/docs/VALIDATION.md)，再选择要复现的单个模块。
+2. 按 [环境与接线说明](github-release/docs/SETUP.md) 安装依赖，核对开发板和实际引脚。
 3. 用 Arduino IDE 打开对应目录中的同名 `.ino` 文件；每个目录都是独立 sketch。
 4. 带网络配置的示例需要将同目录的 `secrets.example.h` 复制为 `secrets.h` 并填写本地参数。私人配置已经加入 `.gitignore`。
 
@@ -63,7 +63,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe web/app.py
 ```
 
-打开 `http://127.0.0.1:3000`。未连接 ESP8266 时，发送操作会返回未连接提示。可信局域网联调方式见 [SETUP.md](docs/SETUP.md#网页与tcp原型)。
+打开 `http://127.0.0.1:3000`。未连接 ESP8266 时，发送操作会返回未连接提示。可信局域网联调方式见 [SETUP.md](github-release/docs/SETUP.md#网页与tcp原型)。
 
 ## 尚待完成
 
@@ -75,6 +75,6 @@ python -m venv .venv
 
 ## 许可与贡献
 
-项目原创部分按 [MIT License](LICENSE) 开放。外部依赖、参考代码及其权利声明见 [第三方说明](THIRD_PARTY_NOTICES.md)。仓库不分发第三方库、飞控固件、参考 PDF 或比赛个人材料。
+项目原创部分按 [MIT License](github-release/LICENSE) 开放。外部依赖、参考代码及其权利声明见 [第三方说明](github-release/THIRD_PARTY_NOTICES.md)。仓库不分发第三方库、飞控固件、参考 PDF 或比赛个人材料。
 
-欢迎提交问题与改进。请在反馈中注明所用 sketch、开发板、依赖版本、复现步骤，以及测试是在软件、台架还是实机环境中进行，见 [贡献说明](CONTRIBUTING.md)。
+欢迎提交问题与改进。请在反馈中注明所用 sketch、开发板、依赖版本、复现步骤，以及测试是在软件、台架还是实机环境中进行，见 [贡献说明](github-release/CONTRIBUTING.md)。
