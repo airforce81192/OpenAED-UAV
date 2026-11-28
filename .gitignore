@@ -1,0 +1,62 @@
+# Private device/network configuration
+secrets.h
+secrets.local.h
+*.local.h
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Python / local virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Arduino / PlatformIO build output
+build/
+.pio/
+*.hex
+*.elf
+*.bin
+*.o
+*.a
+*.map
+*.d
+
+# Local editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.tmp
+*.bak
+*.log
+hs_err_pid*
+
+# Large/private archives and installers
+*.zip
+*.rar
+*.7z
+*.exe
+*.msi
+*.prproj
+*.cfa
+*.pek
+*.mp4
+*.mov
+*.wav
+*.mp3
+
+# Original workspace material should never be added here
+计算机设计/
+计算机设计大赛视频/
+证件照片/
